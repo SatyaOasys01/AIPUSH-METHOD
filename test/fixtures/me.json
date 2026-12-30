@@ -1,0 +1,8 @@
+{
+ "id": "bc95e7dd-6d56-4249-a0c4-c180801e9669",
+ "email": "demo.admin@demo.invalid",
+ "name": "Demo Admin",
+ "roles": [
+  "ADMIN"
+ ]
+}

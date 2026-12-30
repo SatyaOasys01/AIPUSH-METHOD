@@ -1,0 +1,9 @@
+{
+ "connected": false,
+ "key_from": null,
+ "key_hint": null,
+ "model": "gemini-3.8-flash",
+ "web_search": true,
+ "checked_at": null,
+ "checked_by": null
+}

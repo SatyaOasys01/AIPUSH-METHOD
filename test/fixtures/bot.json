@@ -1,0 +1,12 @@
+{
+ "enabled": false,
+ "start_time": "07:00",
+ "accepted_by": null,
+ "websites": 137,
+ "gemini": false,
+ "runs": [],
+ "run": null,
+ "visits": [],
+ "documents_waiting": 0,
+ "summaries_waiting": 0
+}

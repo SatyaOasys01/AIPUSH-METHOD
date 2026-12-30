@@ -1,0 +1,34 @@
+{
+ "imports_waiting": 0,
+ "sources": {
+  "PENDING_VERIFICATION": 128,
+  "MANUAL_REVIEW": 9,
+  "DISABLED": 2
+ },
+ "credentials": {
+  "CLAIMED_UNVERIFIED": 22,
+  "EXPIRED": 1,
+  "VERIFIED": 2
+ },
+ "verdicts": {
+  "NOT_ELIGIBLE": 2
+ },
+ "prebid": {
+  "DRAFT": 1,
+  "WITHDRAWN": 1
+ },
+ "notifications": {
+  "PENDING": 5
+ },
+ "tenders": {
+  "relevant": 2,
+  "new_today": 2,
+  "closing_7_days": 0,
+  "needs_review": 0
+ },
+ "services": {
+  "gemini": false,
+  "mail": "file",
+  "alert_recipients": 0
+ }
+}

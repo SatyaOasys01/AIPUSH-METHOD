@@ -1,0 +1,86 @@
+[
+ {
+  "tender_id": "0f581f43-f251-4c33-8c55-d979cf194c8a",
+  "criterion_id": "fc383ba2-6ee9-41a1-a1cc-d2a3f663ebdc",
+  "status": "DRAFT",
+  "subject": "Pre-bid query: DEMO/CSP/2026/017, Clause 3",
+  "body": "To\nThe Tender Inviting Authority\nDemo Smart City Limited\n\nSubject: Pre-bid query on Clause 3, tender DEMO/CSP/2026/017\n\nDear Sir or Madam,\n\nWe are preparing our bid for \"Development and Maintenance of Citizen Service Portal, Demo State\" and request your consideration of one eligibility condition.\n\nExisting condition (Clause 3):\n\"The bidder must hold CMMI Level 4 for Services.\"\n\nProposed amendment:\nThe bidder should have a valid CMMI for Services appraisal at Level 3 or above.\n\nOur verified qualification:\n- CMMI for Services Level 3, certificate no. SYNTH-SVC-3, valid to 12 May 2028, scope: IT services, all delivery centres\n\nJustification:\nThe work described in this tender is within our verified scope of operations. We hold CMMI for Services Level 3, valid to 12 May 2028, which demonstrates established and independently assessed processes for this work. The proposed condition keeps an objective quality threshold while allowing more qualified bidders to take part, which supports wider competition.\n\nCopies of the supporting documents are enclosed. We request that any change be issued as a corrigendum so that it applies to all bidders.\n\nYours faithfully,\n[Authorised signatory]\n[Designation]\n[Company name]",
+  "original_clause": "The bidder must hold CMMI Level 4 for Services.",
+  "proposed_amendment": "The bidder should have a valid CMMI for Services appraisal at Level 3 or above.",
+  "evidence_ids": [
+   "9a8dfb88-8cfc-4cde-ae7b-419777d01177"
+  ],
+  "drafted_by": "system (template)",
+  "verified_by": null,
+  "verified_at": null,
+  "approved_by": null,
+  "approved_at": null,
+  "approved_hash": null,
+  "submitted_by": null,
+  "submitted_at": null,
+  "submission_channel": null,
+  "submission_reference": null,
+  "response_text": null,
+  "response_outcome": null,
+  "history": [
+   {
+    "at": "2026-12-29T12:26:54.910126+00:00",
+    "by": "system",
+    "note": null,
+    "action": "DRAFTED"
+   }
+  ],
+  "id": "f50312b2-3d7c-4f5c-9e0a-15269abc4d1e",
+  "created_at": "2026-12-29T12:26:54.627355+00:00",
+  "updated_at": "2026-12-29T12:26:54.627355+00:00",
+  "tender_title": "Development and Maintenance of Citizen Service Portal, Demo State",
+  "tender_code": "TND-000002",
+  "clarification_deadline": null,
+  "submission_deadline": "2027-01-18T09:30:00+00:00"
+ },
+ {
+  "tender_id": "dc49beea-3934-4c0c-87fa-88b6b75ea50b",
+  "criterion_id": "2a3749b2-e88f-41d6-ada0-9aa593a88709",
+  "status": "WITHDRAWN",
+  "subject": "Pre-bid query: DEMO/ICCC/2026/041, Clause 2",
+  "body": "To\nThe Tender Inviting Authority\nDemo Smart City Limited\n\nSubject: Pre-bid query on Clause 2, tender DEMO/ICCC/2026/041\n\nDear Sir or Madam,\n\nWe are preparing our bid for \"Integrated Command and Control Centre with Intelligent Video Monitoring, Demo City\" and request your consideration of one eligibility condition.\n\nExisting condition (Clause 2):\n\"The bidder should have a valid CMMI Level 5 for Services certificate on the date of bid submission.\"\n\nProposed amendment:\nThe bidder should have a valid CMMI for Services appraisal at Level 3 or above.\n\nOur verified qualification:\n- CMMI for Services Level 3, certificate no. SYNTH-SVC-3, valid to 12 May 2028, scope: IT services, all delivery centres\n\nJustification:\nThe work described in this tender is within our verified scope of operations. We hold CMMI for Services Level 3, valid to 12 May 2028, which demonstrates established and independently assessed processes for this work. The proposed condition keeps an objective quality threshold while allowing more qualified bidders to take part, which supports wider competition.\n\nCopies of the supporting documents are enclosed. We request that any change be issued as a corrigendum so that it applies to all bidders.\n\nYours faithfully,\n[Authorised signatory]\n[Designation]\n[Company name]",
+  "original_clause": "The bidder should have a valid CMMI Level 5 for Services certificate on the date of bid submission.",
+  "proposed_amendment": "The bidder should have a valid CMMI for Services appraisal at Level 3 or above.",
+  "evidence_ids": [
+   "9a8dfb88-8cfc-4cde-ae7b-419777d01177"
+  ],
+  "drafted_by": "system (template)",
+  "verified_by": null,
+  "verified_at": null,
+  "approved_by": null,
+  "approved_at": null,
+  "approved_hash": null,
+  "submitted_by": null,
+  "submitted_at": null,
+  "submission_channel": null,
+  "submission_reference": null,
+  "response_text": null,
+  "response_outcome": null,
+  "history": [
+   {
+    "at": "2026-12-29T12:26:54.850135+00:00",
+    "by": "system",
+    "note": null,
+    "action": "DRAFTED"
+   },
+   {
+    "at": "2026-12-29T12:26:55.061926+00:00",
+    "by": "system",
+    "note": "The condition changed or is now met, so this request is no longer needed",
+    "action": "WITHDRAWN"
+   }
+  ],
+  "id": "608a51b1-c501-4d89-ba18-607678246bc3",
+  "created_at": "2026-12-29T12:26:54.627355+00:00",
+  "updated_at": "2026-12-29T12:26:54.627355+00:00",
+  "tender_title": "Integrated Command and Control Centre with Intelligent Video Monitoring, Demo City",
+  "tender_code": "TND-000001",
+  "clarification_deadline": "2027-01-04T09:30:00+00:00",
+  "submission_deadline": "2027-01-20T09:30:00+00:00"
+ }
+]

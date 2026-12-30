@@ -1,0 +1,19 @@
+{
+ "states": [
+  "Odisha"
+ ],
+ "organizations": [
+  "Demo Smart City Limited"
+ ],
+ "assignees": [],
+ "sources": [
+  {
+   "id": "8e846aad-66ee-40da-aa08-07aca537d570",
+   "name": "Synthetic portal A (test data)"
+  },
+  {
+   "id": "e375e59e-c460-4c75-8e3a-bc87c5b9461a",
+   "name": "Synthetic portal B (test data)"
+  }
+ ]
+}

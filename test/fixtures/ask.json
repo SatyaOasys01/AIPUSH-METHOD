@@ -1,0 +1,60 @@
+{
+ "conversation_id": "f21ece84-bce2-486e-a1a0-1df94a7562e7",
+ "title": "Prepare the data for Odisha",
+ "message": {
+  "position": 1,
+  "role": "ASSISTANT",
+  "text": "The best match in Odisha is **Integrated Command and Control Centre with Intelligent Video Monitoring, Demo City** (TND-000001): 93% relevant to your keywords, a mandatory condition is not met, 21 days left. It closes 20 Jan 2027, 03:00 PM IST.\n\n2 more:\n- Development and Maintenance of Citizen Service Portal, Demo State (TND-000002), closes 18 Jan 2027, 03:00 PM IST\n- Excavation and lining of minor irrigation canal, Demo Block (TND-000003), closes 10 Jan 2027, 11:59 PM IST\n\nThe Excel file is ready below.",
+  "id": "1d9115b7-c010-41a1-bdc0-d51390469b7f",
+  "created_at": "2026-12-29T12:38:23.892515+00:00",
+  "mode": "BASIC",
+  "files": [
+   {
+    "id": "657b1b23-3e3f-4f15-b7ac-65d132125b33",
+    "name": "Tenders Odisha 2026-12-29.xlsx"
+   }
+  ],
+  "notice": "Gemini is not connected, so this is a basic answer from your records.",
+  "actions": [],
+  "web_query": null,
+  "unconfirmed": [],
+  "tenders": [
+   {
+    "tender_code": "TND-000001",
+    "title": "Integrated Command and Control Centre with Intelligent Video Monitoring, Demo City",
+    "organization": "Demo Smart City Limited",
+    "state": "Odisha",
+    "submission_deadline": "2027-01-20T09:30:00+00:00",
+    "status": "OPEN",
+    "is_synthetic": true,
+    "eligibility_verdict": "NOT_ELIGIBLE",
+    "relevance": 0.9318,
+    "id": "dc49beea-3934-4c0c-87fa-88b6b75ea50b"
+   },
+   {
+    "tender_code": "TND-000002",
+    "title": "Development and Maintenance of Citizen Service Portal, Demo State",
+    "organization": "Demo Smart City Limited",
+    "state": "Odisha",
+    "submission_deadline": "2027-01-18T09:30:00+00:00",
+    "status": "OPEN",
+    "is_synthetic": true,
+    "eligibility_verdict": "NOT_ELIGIBLE",
+    "relevance": 0.8278,
+    "id": "0f581f43-f251-4c33-8c55-d979cf194c8a"
+   },
+   {
+    "tender_code": "TND-000003",
+    "title": "Excavation and lining of minor irrigation canal, Demo Block",
+    "organization": "Demo Smart City Limited",
+    "state": "Odisha",
+    "submission_deadline": "2027-01-10T18:29:00+00:00",
+    "status": "OPEN",
+    "is_synthetic": true,
+    "eligibility_verdict": "NOT_ASSESSED",
+    "relevance": 0.0,
+    "id": "26fab62b-adf5-49ba-a6f7-ee6bc7a3530f"
+   }
+  ]
+ }
+}
