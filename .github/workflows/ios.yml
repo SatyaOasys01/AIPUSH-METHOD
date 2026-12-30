@@ -8,6 +8,15 @@ on:
 permissions:
   contents: read
 
+# A new push replaces a run that is still waiting.
+concurrency:
+  group: iphone-app-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
 jobs:
   # Runs beside the build, so a failed test never stops you from getting the app.
   check:
@@ -20,13 +29,36 @@ jobs:
           channel: stable
           flutter-version: 3.50.4
           cache: true
-      - run: flutter pub get
-      - run: flutter analyze --no-fatal-infos --no-fatal-warnings
-      - run: flutter test
+      - name: Get packages
+        id: packages
+        run: flutter pub get 2>&1 | tee packages.log
+      - name: Read the code
+        if: ${{ !cancelled() && steps.packages.outcome == 'success' }}
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings 2>&1 | tee analyze.log
+      - name: Run the tests
+        if: ${{ !cancelled() && steps.packages.outcome == 'success' }}
+        run: flutter test --reporter expanded 2>&1 | tee test.log
+      - name: List the errors on the Summary page
+        if: ${{ failure() }}
+        run: |
+          {
+            echo '## check: copy everything in these boxes'
+            echo '```'
+            tail -n 25 packages.log || true
+            echo '```'
+            echo '```'
+            grep -E ' error |issues? found|No issues' analyze.log | head -n 80 || true
+            echo '```'
+            echo '```'
+            grep -vE '^[0-9:]+ \+[0-9]+( -[0-9]+)?: [^[]*$' test.log | head -n 250 || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY" 2>/dev/null
 
   iphone:
-    runs-on: macos-latest
-    timeout-minutes: 60
+    # GitHub is short of Apple-silicon Macs (macos-latest). Its Intel Macs start quickly
+    # and build the same iPhone app. Change this back when a later Flutter drops Intel Macs.
+    runs-on: macos-26-intel
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2
@@ -34,9 +66,12 @@ jobs:
           channel: stable
           flutter-version: 3.50.4
           cache: true
-      - run: flutter pub get
-      - run: bash tool/setup_ios.sh
-      - run: flutter build ios --release --no-codesign
+      - name: Get packages
+        run: flutter pub get 2>&1 | tee build.log
+      - name: Create the iPhone project
+        run: bash tool/setup_ios.sh 2>&1 | tee -a build.log
+      - name: Build the app
+        run: flutter build ios --release --no-codesign 2>&1 | tee -a build.log
       - name: Pack the app
         run: |
           mkdir -p out/Payload
@@ -47,3 +82,12 @@ jobs:
           name: BTMS-Tenders-iPhone
           path: out/BTMS-Tenders-unsigned.ipa
           if-no-files-found: error
+      - name: List the errors on the Summary page
+        if: ${{ failure() }}
+        run: |
+          {
+            echo '## iphone: copy everything in this box'
+            echo '```'
+            tail -n 120 build.log || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY" 2>/dev/null
